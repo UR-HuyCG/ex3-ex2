@@ -1,1 +1,1 @@
-window.API_BASE = 'https://REPLACE_WITH_BACKEND_URL';
+window.API_BASE = 'https://ex3-ex2.onrender.com';
