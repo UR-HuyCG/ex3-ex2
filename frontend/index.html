@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý người dùng</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Quản lý người dùng</h1>
+    <section class="card">
+      <form id="user-form">
+        <input type="hidden" id="user-id" />
+        <div class="row">
+          <label>Tên</label>
+          <input id="name" type="text" placeholder="Nhập tên" required />
+        </div>
+        <div class="row">
+          <label>Email</label>
+          <input id="email" type="email" placeholder="Nhập email" required />
+        </div>
+        <div class="row">
+          <label>Vai trò</label>
+          <select id="role">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div class="actions">
+          <button type="submit">Lưu</button>
+          <button type="button" id="cancel-btn">Hủy</button>
+        </div>
+      </form>
+    </section>
+    <section class="card">
+      <h2>Danh sách người dùng</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tên</th>
+              <th>Email</th>
+              <th>Vai trò</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody id="user-table"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
